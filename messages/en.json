@@ -1,0 +1,87 @@
+{
+  "HomePage": {
+    "title": "Mongolian chess championship",
+    "description": "First stage competition of the 64th men's and 56th women's competition",
+    "register": "Register",
+    "more": "See more"
+  },
+  "Header": {
+    "news": "News",
+    "ratings": "Ratings",
+    "organizations": "Organizations",
+    "news_info": "News",
+    "tournament": "Tournament",
+    "mcf": "MCF",
+    "contact": "Contact",
+    "login": "Login",
+    "logoLine1": "MONGOLIAN",
+    "logoLine2": "CHESS FEDERATION",
+    "my_profile": "My profile",
+    "logout": "Log out",
+    "about": "About us",
+    "rules": "Rules and regulations",
+    "report": "Report"
+  },
+  "Login": {
+    "email": "Email",
+    "password": "Password",
+    "rpassword": "Repeat password",
+    "login": "Login",
+    "register": "Register",
+    "fpassword": "Change password",
+    "terms": "Terms of Service",
+    "lname": "Last Name",
+    "fname": "First Name",
+    "phone": "Phone",
+    "back": "Back",
+    "send": "Send",
+    "change": "Change",
+    "npassword": "New password",
+    "please": "Please enter your",
+    "time": "Time",
+    "password_helper": "Password should be 8-20 chars, include uppercase, lowercase, number, and special character.",
+    "code_sent": "Code sent",
+    "please_do": "Please meet the requirements below!",
+    "please_email": "Please enter your email",
+    "please_phone": "Please enter a phone number"
+  },
+  "NewsSection": {
+    "news": "News",
+    "view": "View all"
+  },
+  "TopPlayers": {
+    "players": "Top Players",
+    "view": "View all"
+  },
+  "Partners": {
+    "partners": "Official Partners"
+  },
+  "Tournament": {
+    "tournaments": "All Events",
+    "title": "Title",
+    "Цаг": "Time",
+    "search": "Search"
+  },
+  "Players": {
+    "gender": "Gender",
+    "birthday": "Birthday",
+    "male": "Male",
+    "female": "Female",
+    "memCategory": "Membership category",
+    "send": "Send",
+    "sending": "Sending",
+    "description": "Description",
+    "requested_at": "Requested At",
+    "status": "Status",
+    "pay": "To pay",
+    "request_history": "Request history",
+    "membership": "Membership",
+    "select": "Please select..",
+    "profile_image": "Profile image",
+    "pending": "pending",
+    "approved": "approved",
+    "rejected": "rejected",
+    "category": "Category",
+    "profile": "Profile"
+  }
+}
